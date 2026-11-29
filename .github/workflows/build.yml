@@ -11,7 +11,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Extract project
-        run: unzip standalone_esp_demo.zip
+        run: unzip standalone_esp_demo-1.zip
 
       - uses: actions/setup-java@v4
         with:
